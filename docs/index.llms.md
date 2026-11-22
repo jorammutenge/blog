@@ -10,6 +10,12 @@ Subscribe to get future posts via email (or grab the [RSS feed](./index.xml))
 
 Subscribe
 
+November 21, 2026
+
+## [Useful or useless work, the time spent is the same](posts/useful-or-useless-work/index.llms.md)
+
+[Read more](posts/useful-or-useless-work/index.llms.md)
+
 November 11, 2026
 
 ## [Shopping for permission](posts/shopping-for-permission/index.llms.md)
