@@ -2,7 +2,7 @@
 
 November 21, 2026
 
-# Useful or useless work, the time spent is the same
+# Useful or useless work, time spent is the same
 
 As someone who constantly strives for success, this may be one of the most profound realizations I’ve ever had. Time is just a measure of the passage of moments, but what you do with those moments can change your situation in life. An hour spent doing useful work is far more valuable than an hour spent doing useless work. And yet, both take the same amount of time. It’s the same hour!
 

@@ -12,7 +12,7 @@ Subscribe
 
 November 21, 2026
 
-## [Useful or useless work, the time spent is the same](posts/useful-or-useless-work/index.llms.md)
+## [Useful or useless work, time spent is the same](posts/useful-or-useless-work/index.llms.md)
 
 [Read more](posts/useful-or-useless-work/index.llms.md)
 
