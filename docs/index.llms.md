@@ -10,6 +10,12 @@ Subscribe to get future posts via email (or grab the [RSS feed](./index.xml))
 
 Subscribe
 
+December 6, 2026
+
+## [Learning is changing behavior](posts/learning-is-changing-behavior/index.llms.md)
+
+[Read more](posts/learning-is-changing-behavior/index.llms.md)
+
 November 21, 2026
 
 ## [Useful or useless work, time spent is the same](posts/useful-or-useless-work/index.llms.md)

@@ -10,7 +10,33 @@
 <atom:link href="https://www.jorammutenge.com/index.xml" rel="self" type="application/rss+xml"/>
 <description>Writing by Joram Mutenge.</description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Sat, 21 Nov 2026 06:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 06:00:00 GMT</lastBuildDate>
+<item>
+  <title>Learning is changing behavior</title>
+  <link>https://www.jorammutenge.com/posts/learning-is-changing-behavior/</link>
+  <description><![CDATA[ 
+<!-- Top-right corner: light/dark toggle (added by theme-toggle.html), then Quarto search. -->
+<div class="site-tools">
+  <div id="quarto-search" title="Search"></div>
+</div>
+
+
+
+
+<p>I’ve learned many things from Seth Godin, particularly his message about <a href="https://seths.blog/2015/03/pick-yourself-and-responsibility/">picking yourself</a>. In fact, if you read his material or listen to him speak, you’ll notice that it’s a message he keeps drumming home. I’ve heard it multiple times, but I wasn’t putting it into practice. So, did I learn the message? No, I didn’t.</p>
+<p>Learning is changing behavior. It doesn’t matter how many times you hear a message or how well you understand it. If you don’t change the way you do things to align with that message, then you haven’t really learned anything.</p>
+<p>For a long time, I wanted to have a podcast that involved interviewing people, but I was scared to start my own. Instead, I kept reaching out to people who had paused their podcasts, hoping they would hand them over to me so I could revive them. I reached out to several people multiple times, as I recount in <a href="https://www.jorammutenge.com/posts/shopping-for-permission/">this post</a>, but none of them agreed.</p>
+<p>Looking back, the whole experience feels pathetic. All I needed to do was pick myself. Well, now I have. You can listen to the first episode of my new podcast, <em>Show Me The Numbers</em>, where I talk to people who work with numbers. My longtime friend was kind enough to be my first guest.</p>
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/0L8GuD594Cae2qTHhHu9En?utm_source=generator&amp;theme=0&amp;si=19f48c5e4e044809" width="100%" height="152" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy">
+</iframe>
+<p>If you work in a profession that involves using numbers extensively, I’d love to have you as my next guest. Send me an email.</p>
+
+
+
+ ]]></description>
+  <guid>https://www.jorammutenge.com/posts/learning-is-changing-behavior/</guid>
+  <pubDate>Sun, 06 Dec 2026 06:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Useful or useless work, time spent is the same</title>
   <link>https://www.jorammutenge.com/posts/useful-or-useless-work/</link>
@@ -764,49 +790,6 @@
  ]]></description>
   <guid>https://www.jorammutenge.com/posts/humility/</guid>
   <pubDate>Wed, 07 May 2025 05:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Stimulus stacking: The 21st century addiction</title>
-  <link>https://www.jorammutenge.com/posts/stimulus-stacking/</link>
-  <description><![CDATA[ 
-<!-- Top-right corner: light/dark toggle (added by theme-toggle.html), then Quarto search. -->
-<div class="site-tools">
-  <div id="quarto-search" title="Search"></div>
-</div>
-
-
-
-
-<p>The other day in the library, I noticed a teenage girl — probably in high school — reading a book. But she wasn’t <em>just</em> reading. Every few lines, she glanced at her phone and started scrolling. One moment with her book, the next with her screen. Back and forth. Paragraph, scroll. Sentence, swipe. It went on like this for quite a while.</p>
-<p>I’m not judging her — the truth is, she’s not alone. In fact, she’s a mirror of our times. What she was doing has a name, and it’s something many of us do without even realizing: a modern addiction known as <em>stimulus stacking</em>.</p>
-<section id="what-is-stimulus-stacking" class="level2">
-<h2 data-anchor-id="what-is-stimulus-stacking">What is stimulus stacking?</h2>
-<p>At its core, stimulus stacking is the habit of layering multiple sources of stimulation at once to maximize short-term pleasure. It’s when you binge a show while scrolling through TikTok. Or chat with friends while checking social media notifications. You’re doing more than one thing — not because you have to, but because your brain craves that rush of constant input.</p>
-</section>
-<section id="is-this-a-dangerous-addiction" class="level2">
-<h2 data-anchor-id="is-this-a-dangerous-addiction">Is this a dangerous addiction?</h2>
-<p>It may not land you in the hospital like smoking or drugs, but stimulus stacking is quietly eroding your ability to focus and enjoy the moment. The reality is that we’re terrible at multitasking — and deep down, we know it. As Naval Ravikant warns us:</p>
-<blockquote class="blockquote">
-<p>Any moment when you’re not in that moment, you’re dead to that moment. Your mind is off doing something else or living in some imagined reality that is just a very poor substitute of the actual reality.</p>
-</blockquote>
-<p>The supposed enjoyment we get from doing everything at once is often less than the satisfaction we’d feel from giving just one activity our full attention. Watching a movie <em>or</em> scrolling social media is fine. But doing both? Neither ends up truly satisfying.</p>
-<p>I’m reminded of a Chinese proverb:</p>
-<blockquote class="blockquote">
-<p>A man who chases two rabbits ends up catching none.</p>
-</blockquote>
-<p>Entertainment is a good thing — in the right dose, at the right time. But trying to consume it all at once leaves us restless and empty. There’s a time to watch a movie. A time to be with friends. A time to read. A time to… you get the idea.</p>
-</section>
-<section id="is-this-one-of-your-addictions" class="level2">
-<h2 data-anchor-id="is-this-one-of-your-addictions">Is this one of your addictions?</h2>
-<p>So, how’s your own stimulus stacking habit? Are you in control, or is it running the show? What combinations do you find yourself doing — even though you know they don’t belong together?</p>
-<p>I’d love to hear from you.</p>
-
-
-</section>
-
- ]]></description>
-  <guid>https://www.jorammutenge.com/posts/stimulus-stacking/</guid>
-  <pubDate>Fri, 02 May 2025 05:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>
