@@ -1,6 +1,6 @@
 [![Joram Mutenge](./images/avatar.jpg) Joram Mutenge](./)
 
-[Data professional](https://www.linkedin.com/in/jorammutenge/), [speaker](https://www.youtube.com/watch?v=5-4xTrN-M98), essayist, podcaster, and author. Wrote two data books: [Deep Analysis with Polars](https://www.amazon.com/dp/B0GXG1BHG6/), and [Deep Analysis with Pandas](https://www.amazon.com/dp/B0HLS1QZVB/). Wrote [Unlaid](https://www.amazon.com/dp/B0B2WZJM1M/), a semi-autobiographical novel. Host of [50 Things That Define Zambia](https://open.spotify.com/show/1An3ofQtg1XsvdYqwrY4Lq) podcast. [Financical](https://financical.substack.com/) on substack.
+[Data professional](https://www.linkedin.com/in/jorammutenge/), [speaker](https://www.youtube.com/watch?v=5-4xTrN-M98), essayist, [podcaster](https://open.spotify.com/show/4oWL25tl2dzSt7a76Ej9C7), and author. Wrote two data books: [Deep Analysis with Polars](https://www.amazon.com/dp/B0GXG1BHG6/), and [Deep Analysis with Pandas](https://www.amazon.com/dp/B0HLS1QZVB/). Wrote [Unlaid](https://www.amazon.com/dp/B0B2WZJM1M/), a semi-autobiographical novel. Host of [50 Things That Define Zambia](https://open.spotify.com/show/1An3ofQtg1XsvdYqwrY4Lq) podcast. [Financical](https://financical.substack.com/) on substack.
 
 ------------------------------------------------------------------------
 

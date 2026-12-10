@@ -182,7 +182,7 @@ gtag('config', 'G-5Y1ZXKXMBX', { 'anonymize_ip': true});
 <section class="bio">
   <!-- Edit this paragraph: it appears at the top of the home page and at the bottom of every post. -->
   <p>
-    <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/jorammutenge/">Data professional</a>, <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=5-4xTrN-M98">speaker</a>, essayist, podcaster, and author. Wrote two data books: <a target="_blank" rel="noopener" href="https://www.amazon.com/dp/B0GXG1BHG6/">Deep Analysis with Polars</a>, and <a target="_blank" rel="noopener" href="https://www.amazon.com/dp/B0HLS1QZVB/">Deep Analysis with Pandas</a>. Wrote <a target="_blank" rel="noopener" href="https://www.amazon.com/dp/B0B2WZJM1M/">Unlaid</a>, a semi-autobiographical novel. Host of <a target="_blank" rel="noopener" href="https://open.spotify.com/show/1An3ofQtg1XsvdYqwrY4Lq">50 Things That Define Zambia</a> podcast. <a target="_blank" rel="noopener" href="https://financical.substack.com/">Financical</a> on substack.
+    <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/jorammutenge/">Data professional</a>, <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=5-4xTrN-M98">speaker</a>, essayist, <a target="_blank" rel="noopener" href="https://open.spotify.com/show/4oWL25tl2dzSt7a76Ej9C7">podcaster</a>, and author. Wrote two data books: <a target="_blank" rel="noopener" href="https://www.amazon.com/dp/B0GXG1BHG6/">Deep Analysis with Polars</a>, and <a target="_blank" rel="noopener" href="https://www.amazon.com/dp/B0HLS1QZVB/">Deep Analysis with Pandas</a>. Wrote <a target="_blank" rel="noopener" href="https://www.amazon.com/dp/B0B2WZJM1M/">Unlaid</a>, a semi-autobiographical novel. Host of <a target="_blank" rel="noopener" href="https://open.spotify.com/show/1An3ofQtg1XsvdYqwrY4Lq">50 Things That Define Zambia</a> podcast. <a target="_blank" rel="noopener" href="https://financical.substack.com/">Financical</a> on substack.
   </p>
   <hr class="bio-rule">
   <!-- Shown at the end of posts only (in place of the rule above); hidden on the home page. -->
@@ -264,6 +264,24 @@ gtag('config', 'G-5Y1ZXKXMBX', { 'anonymize_ip': true});
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp("https:\/\/www\.jorammutenge\.com");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -278,6 +296,12 @@ gtag('config', 'G-5Y1ZXKXMBX', { 'anonymize_ip': true});
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
           if (!link.classList.contains('no-external-icon')) {
           }
         }
